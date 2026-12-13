@@ -1,0 +1,36 @@
+{
+  "settings": {},
+  "users": {
+    "254754331834@s.whatsapp.net": {},
+    "254714131429@s.whatsapp.net": {},
+    "254797631263@s.whatsapp.net": {}
+  },
+  "groups": {
+    "120363405053117138@g.us": {}
+  },
+  "stats": {
+    "messages": 22,
+    "commands": {
+      "ping": 1,
+      "menu": 1,
+      "groupinfo": 1,
+      "help": 4,
+      "weather": 2,
+      "time": 1,
+      "calc": 1,
+      "toimg": 1,
+      "tr": 1,
+      "aiprovider": 1,
+      "mode": 1,
+      "about": 1,
+      "repo": 1,
+      "stats": 1,
+      "owner": 1
+    }
+  },
+  "lids": {
+    "112859308675126@lid": "254797631263@s.whatsapp.net",
+    "245333565169728@lid": "254754331834@s.whatsapp.net",
+    "138904208433294@lid": "254714131429@s.whatsapp.net"
+  }
+}
