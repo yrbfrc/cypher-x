@@ -1,0 +1,10 @@
+node_modules/
+session/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+coverage/
+.nyc_output/
+src/lib/*.backup-*

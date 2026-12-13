@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Cypher X — status</title>
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="logo" aria-hidden="true">X</div>
+        <div>
+          <h1 id="name">Cypher X</h1>
+          <p class="sub"><span id="pill" class="pill">connecting…</span> <span id="version"></span></p>
+        </div>
+      </header>
+
+      <section class="grid" aria-live="polite">
+        <article><span>Uptime</span><strong id="uptime">–</strong></article>
+        <article><span>Commands</span><strong id="commands">–</strong></article>
+        <article><span>Messages seen</span><strong id="messages">–</strong></article>
+        <article><span>Commands run</span><strong id="run">–</strong></article>
+      </section>
+
+      <section class="cols">
+        <article>
+          <h2>Top commands</h2>
+          <ol id="top" class="list"></ol>
+        </article>
+        <article>
+          <h2>Categories</h2>
+          <ul id="cats" class="chips"></ul>
+        </article>
+        <article>
+          <h2>System</h2>
+          <dl id="sys"></dl>
+        </article>
+      </section>
+
+      <footer>Built by Spartan (<a href="https://github.com/yrbfrc">yrbfrc</a>) · refreshes every 5s</footer>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
