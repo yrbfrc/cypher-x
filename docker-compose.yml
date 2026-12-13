@@ -1,0 +1,12 @@
+services:
+  cypher-x:
+    build: .
+    image: cypher-x:latest
+    container_name: cypher-x
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - '3000:3000'
+    volumes:
+      - ./session:/app/session # WhatsApp login (keep private!)
+      - ./data:/app/data # settings, bans, stats

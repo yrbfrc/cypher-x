@@ -1,0 +1,15 @@
+{
+  "name": "Cypher X",
+  "description": "A fast, modular, modern WhatsApp bot with AI, stickers, group tools and a live dashboard.",
+  "repository": "https://github.com/yrbfrc/cypher-x",
+  "keywords": ["whatsapp", "bot", "baileys", "gemini"],
+  "env": {
+    "OWNER_NUMBERS": { "description": "Your WhatsApp number with country code, digits only.", "required": true },
+    "PAIRING_NUMBER": {
+      "description": "Number to link with an 8-character pairing code (check the logs for the code).",
+      "required": true
+    },
+    "GEMINI_API_KEY": { "description": "Optional. Free key from aistudio.google.com.", "required": false },
+    "DASHBOARD_TOKEN": { "description": "Optional but recommended. Protects /api/status.", "required": false }
+  }
+}

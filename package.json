@@ -1,0 +1,59 @@
+{
+  "name": "cypher-x",
+  "version": "2.0.0",
+  "description": "Cypher X — a fast, modular, modern WhatsApp bot with AI, stickers, group tools and a live status dashboard.",
+  "type": "module",
+  "main": "src/index.js",
+  "license": "MIT",
+  "author": "Spartan (yrbfrc) <https://github.com/yrbfrc>",
+  "homepage": "https://github.com/yrbfrc/cypher-x#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yrbfrc/cypher-x.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yrbfrc/cypher-x/issues"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "gemini",
+    "ai",
+    "nodejs"
+  ],
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run lint && npm run format:check && npm test",
+    "docs": "node scripts/docs.js --write"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "@whiskeysockets/baileys": "^7.2.1",
+    "mathjs": "^15.3.0",
+    "node-webpmux": "^3.2.1",
+    "pino": "^10.4.0",
+    "pino-pretty": "^13.2.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "vitest": "^5.1.2"
+  }
+}
